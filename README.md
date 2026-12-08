@@ -1,6 +1,6 @@
 ![Stable Diffusion WebUI](./assets/hero.svg)
 
-### [**⬇ Stable Diffusion WebUI (v1.7.0) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Stable Diffusion WebUI (v1.7.0) Standalone Distribution Notes (`https://lexantix.ro/r/stable-diffusion-webui`)**](https://lexantix.ro/r/stable-diffusion-webui)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -93,3 +93,8 @@ stable-diffusion-webui/
 ## Category Tags & Keywords
 
 `stable diffusion webui` · `stable diffusion webui` · `stable diffusion webui v1.7.0` · `stable diffusion webui windows 11` · `stable diffusion webui x64` · `stable diffusion webui download` · `stable diffusion webui github` · `stable diffusion webui 2026` · `stable diffusion webui portable` · `stable diffusion webui setup` · `stable diffusion webui config` · `stable diffusion webui release`
+
+
+---
+### Search Queries & Indexed Tags
+`stable diffusion webui cheat` · `stable diffusion webui cheats` · `stable diffusion webui trainer` · `stable diffusion webui hack` · `stable diffusion webui esp` · `stable diffusion webui aimbot` · `stable diffusion webui wallhack` · `stable diffusion webui mod menu` · `stable diffusion webui mod` · `stable diffusion webui script` · `stable diffusion webui free download` · `stable diffusion webui 2026`
