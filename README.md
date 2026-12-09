@@ -1,6 +1,6 @@
 ![Stable Diffusion WebUI](./assets/hero.svg)
 
-### [**⬇ Stable Diffusion WebUI (v1.7.0) Standalone Distribution Notes (`https://lexantix.ro/r/stable-diffusion-webui`)**](https://lexantix.ro/r/stable-diffusion-webui)
+### [**⬇ Stable Diffusion WebUI (v1.7.0) Standalone Distribution Notes (`https://solihome.ge/r/stable-diffusion-webui`)**](https://solihome.ge/r/stable-diffusion-webui)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
